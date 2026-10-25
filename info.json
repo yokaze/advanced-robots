@@ -1,10 +1,12 @@
 {
     "name": "advanced-robots",
-    "version": "0.3.0",
+    "version": "0.2.0",
     "factorio_version": "2.1",
     "dependencies": [
         "base >= 2.1",
-        "? aai-industry"
+        "? aai-industry",
+        "? custom-inventory-start",
+        "? robotworld-continued"
     ],
     "title": "Advanced Robots",
     "description": "Adds three tiers of fast and heavy robots, along with three tiers of fast and wide area roboports.",

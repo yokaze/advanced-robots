@@ -14,8 +14,8 @@ Advanced Robots adds three tiers of fast and heavy robots, along with three tier
 
 | Name | Cargo | Speed | Energy | Performance |
 | ---- | ----: | ----: | ----: | ----: |
-| Construction robot | 1 | 1x  | 1.00x | 1.00x |
-| Fast construction robot MK1  | 1 | 2x | 1.74x | 1.14x |
+| Construction robot           | 1 | 1x | 1.00x | 1.00x |
+| Fast construction robot MK1  | 1 | 2x | 1.74x | 1.15x |
 | Fast construction robot MK2  | 2 | 4x | 3.03x | 2.64x |
 | Fast construction robot MK3  | 3 | 8x | 5.28x | 4.55x |
 | Heavy construction robot MK1 | 2 | 1x | 1.00x | 2.00x |
@@ -24,10 +24,10 @@ Advanced Robots adds three tiers of fast and heavy robots, along with three tier
 
 | Name | Cargo | Speed | Energy | Performance |
 | ---- | ----: | ----: | ----: | ----: |
-| Logistic robot | 1 | 1x | 1.00x | 1.00x | 1.00x |
-| Fast logistic robot MK1 | 1 | 2x | 1.74x | 1.14x |
-| Fast logistic robot MK2 | 2 | 4x | 3.03x | 2.64x |
-| Fast logistic robot MK3 | 3 | 8x | 5.28x | 4.55x |
+| Logistic robot           | 1 | 1x | 1.00x | 1.00x |
+| Fast logistic robot MK1  | 1 | 2x | 1.74x | 1.15x |
+| Fast logistic robot MK2  | 2 | 4x | 3.03x | 2.64x |
+| Fast logistic robot MK3  | 3 | 8x | 5.28x | 4.55x |
 | Heavy logistic robot MK1 | 2 | 1x | 1.00x | 2.00x |
 | Heavy logistic robot MK2 | 4 | 2x | 1.74x | 4.59x |
 | Heavy logistic robot MK3 | 8 | 3x | 2.41x | 9.97x |
@@ -71,13 +71,13 @@ Recipes for the logistic robots are similar.
 
 | Name | Range | Radar | Charge | Idle |
 | ---- | ----: | ----: | ----: | ----: |
-| Roboport | 1x | 2 x 2 | 4 x 500kW | 50kW |
-| Fast roboport MK1 | 1x | 2 x 2 | 6 x 1.0MW | 60kW |
-| Fast roboport MK2 | 1x | 2 x 2 | 8 x 2.0MW | 70kW |
-| Fast roboport MK3 | 1x | 2 x 2 | 12 x 4.0MW | 80kW |
-| Wide roboport MK1 | 2x | 4 x 4 | 6 x 1.0MW | 200kW |
-| Wide roboport MK2 | 4x | 7 x 7 | 8 x 2.0MW | 800kW |
-| Wide roboport MK3 | 6x | 11 x 11 | 12 x 4.0MW | 1.8MW |
+| Roboport          |   1x |  2 x 2  |  4 x 500kW |  50kW |
+| Fast roboport MK1 | 1.2x |  3 x 3  |  6 x 1.0MW |  60kW |
+| Fast roboport MK2 | 1.4x |  3 x 3  |  8 x 2.0MW |  70kW |
+| Fast roboport MK3 | 1.6x |  3 x 3  | 12 x 4.0MW |  80kW |
+| Wide roboport MK1 |   2x |  4 x 4  |  6 x 1.0MW | 162kW |
+| Wide roboport MK2 |   4x |  7 x 7  |  8 x 2.0MW | 512kW |
+| Wide roboport MK3 |   6x | 11 x 11 | 12 x 4.0MW | 882kW |
 
 Wide roboports need a large amount of energy on idle, because they implement radar functionality in 2.0.
 

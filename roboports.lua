@@ -108,7 +108,7 @@ for i = 1, 3 do
 		charge = 2 ^ i,
 		parallel = parallels[i],
 		battery = (2 ^ i) * parallels[i] / 4,
-		usage = 4 * i * i,
+		usage = (2 * i * (1 - i * 0.1)) ^ 2,
 	}
 	ingredients = {
 		{ type = "item", name = prev, amount = 1 },

@@ -6,33 +6,11 @@ circuits = {
 	"processing-unit",
 }
 
-function get_fast_tiered_spec(tier)
-	return {
-		speed = 2 ^ tier,
-		cargo = tier,
-		battery = (2 ^ tier) ^ 0.8,
-		efficiency = (2 ^ tier) ^ 0.2,
-	}
-end
-
-function get_heavy_tiered_spec(tier)
-	return {
-		speed = tier,
-		cargo = 2 ^ tier,
-		battery = tier ^ 0.8,
-		efficiency = tier ^ 0.2,
-	}
-end
-
 function register(base_entity, base_item, name, spec, ingredients, icon)
 	local entity = table.deepcopy(base_entity)
 	entity.name = name
 	entity.minable.result = name
-	entity.speed = entity.speed * spec.speed
-	entity.max_payload_size = entity.max_payload_size * spec.cargo
-
-	entity.max_energy = utility.multiply_unit_value(entity.max_energy, spec.battery)
-	entity.energy_per_move = utility.multiply_unit_value(entity.energy_per_move, 1 / spec.efficiency)
+	entity = utility.fill_robot_spec(base_entity, entity, spec)
 
 	local item = table.deepcopy(base_item)
 	item.name = name
@@ -86,7 +64,7 @@ for i = 1, 3 do
 		data.raw["construction-robot"]["construction-robot"],
 		data.raw["item"]["construction-robot"],
 		name,
-		get_fast_tiered_spec(i),
+		utility.get_fast_robot_spec(i),
 		ingredients,
 		string.format("__advanced-robots__/graphics/F%d.png", i)
 	)
@@ -114,7 +92,7 @@ for i = 1, 3 do
 		data.raw["construction-robot"]["construction-robot"],
 		data.raw["item"]["construction-robot"],
 		name,
-		get_heavy_tiered_spec(i),
+		utility.get_heavy_robot_spec(i),
 		ingredients,
 		string.format("__advanced-robots__/graphics/H%d.png", i)
 	)
@@ -142,7 +120,7 @@ for i = 1, 3 do
 		data.raw["logistic-robot"]["logistic-robot"],
 		data.raw["item"]["logistic-robot"],
 		name,
-		get_fast_tiered_spec(i),
+		utility.get_fast_robot_spec(i),
 		ingredients,
 		string.format("__advanced-robots__/graphics/F%d.png", i)
 	)
@@ -171,7 +149,7 @@ for i = 1, 3 do
 		data.raw["logistic-robot"]["logistic-robot"],
 		data.raw["item"]["logistic-robot"],
 		name,
-		get_heavy_tiered_spec(i),
+		utility.get_heavy_robot_spec(i),
 		ingredients,
 		string.format("__advanced-robots__/graphics/H%d.png", i)
 	)
