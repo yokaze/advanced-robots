@@ -58,7 +58,7 @@ function register(base_entity, base_item, name, spec, ingredients, icon)
 	if utility.any(ingredients, function(x)
 		return x.type == "fluid"
 	end) then
-		recipe.category = "crafting-with-fluid"
+		recipe.categories = { "crafting-with-fluid" }
 	end
 
 	data:extend({ entity, item, recipe })
