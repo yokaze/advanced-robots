@@ -77,11 +77,11 @@ for i = 1, 3 do
 	name = utility.get_tiered_roboport_name("fast", i)
 	prev = utility.get_tiered_roboport_name("fast", i - 1)
 	spec = {
-		range = 1,
+		range = 1 + i * 0.2,
 		charge = 2 ^ i,
 		parallel = parallels[i],
 		battery = (2 ^ i) * parallels[i] / 4,
-		usage = 1,
+		usage = 1 + i * 0.2,
 	}
 	ingredients = {
 		{ type = "item", name = prev, amount = 1 },
