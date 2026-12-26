@@ -4,6 +4,7 @@ Date: 25. 10. 2026
   Changes:
     - Added fast roboports.
     - Added startup settings.
+    - Added startup settings to override the default capacity of construction and logistic robots.
     - Reduced Wide roboport MK3 coverage from 8x to 6x.
 
 ---------------------------------------------------------------------------------------------------

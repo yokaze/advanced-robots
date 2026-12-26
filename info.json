@@ -6,7 +6,9 @@
         "base >= 2.1",
         "? aai-industry",
         "? custom-inventory-start",
-        "? robotworld-continued"
+        "? robotworld-continued",
+        "(?) Krastorio2",
+        "(?) space-exploration"
     ],
     "title": "Advanced Robots",
     "description": "Adds three tiers of fast and heavy robots, along with three tiers of fast and wide area roboports.",
