@@ -1,5 +1,5 @@
 # Advanced Robots
-Advanced Robots adds three tiers of fast and heavy robots, along with three tiers of wide area roboports.
+Advanced Robots adds three tiers of fast and heavy robots, along with three tiers of fast and wide area roboports.
 
 - Fast construction robot MK1-3
 - Heavy construction robot MK1-3
@@ -38,7 +38,7 @@ Performance shows how many items a robot can handle per a same amount of energy.
 
 - Fast construction robot MK1
     - 2 Construction robots
-    - 2 Electoronic circuits
+    - 2 Electronic circuits
     - 2 Low density structures
 - Fast construction robot MK2
     - 2 Fast construction robots MK1
@@ -51,7 +51,7 @@ Performance shows how many items a robot can handle per a same amount of energy.
     - 10 Lubricant
 - Heavy construction robot MK1
     - 2 Construction robots
-    - 2 Electoronic circuits
+    - 2 Electronic circuits
     - 2 Low density structures
 - Heavy construction robot MK2
     - 2 Heavy construction robots MK1
@@ -83,6 +83,18 @@ Wide roboports need a large amount of energy on idle, because they implement rad
 
 ### Recipe
 
+- Fast roboport MK1
+    - 1 Roboport
+    - 50 Copper cables
+    - 50 Electronic circuits
+- Fast roboport MK2
+    - 1 Fast roboport MK1
+    - 50 Advanced circuits
+    - 50 Engine units
+- Fast roboport MK3
+    - 1 Fast roboport MK2
+    - 50 Processing units
+    - 50 Electric engine units
 - Wide roboport MK1
     - 1 Roboport
     - 50 Copper cables
