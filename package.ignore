@@ -2,6 +2,8 @@
 .gitignore
 Makefile
 aqua.yaml
+icons.py
 package.ignore
 screenshot/item.png
 screenshot/research.png
+table.py
